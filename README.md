@@ -4,33 +4,39 @@
 
 Welcome, and thanks for stopping by!
 
-I'm a software developer in Vestfold, Norway, with more than ten years of experience. I build websites, apps and tools that make everyday tasks easier, mostly with **Laravel, Vue, TypeScript and Python**. I also love photography and electronics, so many of my projects end up with a camera and a Raspberry Pi in them.
+I'm a software developer in Vestfold, Norway. I build websites, apps and tools that make everyday tasks easier, mostly with **Laravel, Vue, TypeScript and Python**. I also love photography and electronics, so many of my projects end up with a camera and a Raspberry Pi in them.
 
 **I'm open to new projects and job opportunities.** [Send me an email](mailto:terje@nesthus.no), in Norwegian or English.
 
-## Things you can try
+## What I'm most proud of
 
-I built these and run them myself:
+### 📷 [raspilapse](https://github.com/ekstremedia/raspilapse)
 
-- 📷 **[nesthus.no](https://nesthus.no/public/cameras)**: live cameras, weather, tides and northern lights, updated in real time
+My magnum opus. Raspilapse turns a Raspberry Pi and a camera module into a timelapse camera that runs around the clock, all year.
+
+The hard part is the change from day to night. Raspilapse adjusts the exposure little by little, from a fraction of a millisecond in daylight to 20 seconds in the dark, so a sunset fades into a night sky without flicker or sudden jumps. By day it can blend several exposures into one picture, which keeps the detail in both the bright sky and the dark ground. Every morning it turns the day before into a finished video.
+
+It's written in Python, and it runs the cameras on my own website.
+
+▶️ **[Watch a sunset turn into night](https://youtu.be/AAI5toBP7wc?t=75)** · 🔴 **[See the cameras live](https://nesthus.no/public/cameras)**
+
+### 📦 Laravel packages
+
+- **[laravel-netatmo-weather](https://github.com/ekstremedia/laravel-netatmo-weather)**: collects data from your Netatmo weather stations, with ready-made pages you can share publicly
+- **[laravel-yr](https://github.com/ekstremedia/laravel-yr)**: weather forecasts, sunrise, sunset and moon phases from Yr and MET Norway
+- **[laravel-youtube](https://github.com/ekstremedia/laravel-youtube)**: uploads and manages YouTube videos, and fetches transcripts
+
+### 🦍 [Ape](https://github.com/ekstremedia/ape)
+
+Short for Agent Plan and Execute. It helps AI coding agents like Claude Code and Codex with bigger jobs: write a plan first, then let smaller agents carry it out, with an independent review. The plan is a plain Markdown file that keeps your place, so you can stop and pick up again later.
+
+## Sites I've built and run
+
+- 🌌 **[nesthus.no](https://nesthus.no)**: live cameras, weather, tides and northern lights, updated in real time
 - 🥾 **[TurLink](https://turlink.no)**: a hiking companion where you can open and fix GPX files right in your browser
 - 📰 **[Vestfold.info](https://vestfold.info)**: local news, jobs, events and weather for Vestfold
-- 🧠 **[Huske](https://huske.app)**: an app for remembering things, like receipts, car service, medication and trips
 
 The code for these is private, but I'm happy to show you around.
-
-## Open source
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [raspilapse](https://github.com/ekstremedia/raspilapse) | Shoots timelapses around the clock, from daylight to 20-second night exposures, without flicker | Python, Raspberry Pi |
-| [laravel-starter-kit](https://github.com/ekstremedia/laravel-starter-kit) | A Laravel app with login, admin, roles, realtime and tests already in place | Laravel, Vue, Docker |
-| [vipps-php](https://github.com/ekstremedia/vipps-php) | Unofficial SDK for payments and login with Vipps MobilePay | PHP |
-| [kart3d](https://github.com/ekstremedia/kart3d) | Shows hiking routes on Norwegian maps in 3D and flies along them | TypeScript, MapLibre |
-| [Bird feeder camera](https://github.com/ekstremedia/rpi5-birdcam-hailo-bioclip) | Spots birds at the feeder, works out the species and streams it live | Python, YOLOv8, BioCLIP |
-| [Ape](https://github.com/ekstremedia/ape) | Helps AI coding agents plan bigger jobs and pick up where they left off | Python |
-
-I also maintain Laravel packages for [Netatmo weather stations](https://github.com/ekstremedia/laravel-netatmo-weather), [Yr forecasts](https://github.com/ekstremedia/laravel-yr) and [YouTube uploads](https://github.com/ekstremedia/laravel-youtube).
 
 ## Say hello
 
