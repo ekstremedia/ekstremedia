@@ -8,9 +8,7 @@ I'm a software developer in Vestfold, Norway. I build websites, apps and tools t
 
 **I'm open to new projects and job opportunities.** [Send me an email](mailto:terje@nesthus.no), in Norwegian or English.
 
-## What I'm most proud of
-
-### 📷 [raspilapse](https://github.com/ekstremedia/raspilapse)
+## 📷 [raspilapse](https://github.com/ekstremedia/raspilapse)
 
 My magnum opus. Raspilapse turns a Raspberry Pi and a camera module into a timelapse camera that runs around the clock, all year.
 
@@ -20,13 +18,13 @@ It's written in Python, and it runs the cameras on my own website.
 
 ▶️ **[Watch a sunset turn into night](https://youtu.be/AAI5toBP7wc?t=75)** · 🔴 **[See the cameras live](https://nesthus.no/public/cameras)**
 
-### 📦 Laravel packages
+## 📦 Laravel packages
 
 - **[laravel-netatmo-weather](https://github.com/ekstremedia/laravel-netatmo-weather)**: collects data from your Netatmo weather stations, with ready-made pages you can share publicly
 - **[laravel-yr](https://github.com/ekstremedia/laravel-yr)**: weather forecasts, sunrise, sunset and moon phases from Yr and MET Norway
 - **[laravel-youtube](https://github.com/ekstremedia/laravel-youtube)**: uploads and manages YouTube videos, and fetches transcripts
 
-### 🦍 [Ape](https://github.com/ekstremedia/ape)
+## 🦍 [Ape](https://github.com/ekstremedia/ape)
 
 Short for Agent Plan and Execute. It helps AI coding agents like Claude Code and Codex with bigger jobs: write a plan first, then let smaller agents carry it out, with an independent review. The plan is a plain Markdown file that keeps your place, so you can stop and pick up again later.
 
