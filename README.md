@@ -8,6 +8,14 @@ I'm a software developer in Vestfold, Norway. I build websites, apps and tools t
 
 **I'm open to new projects and job opportunities.** [Send me an email](mailto:terje@nesthus.no), in Norwegian or English.
 
+## 🥾 [TurLink](https://turlink.no)
+
+A hiking map for Norway that runs in your browser. Find marked trails, record your walk, and share it with friends, live or afterwards. Walks are private until you share them, and you don't need an account to get started.
+
+It also has a [GPX tool](https://turlink.no/gpx) that shows your track on a map and in 3D, fixes GPS errors and draws new routes. Files open on your own device and are only uploaded if you save them to your account.
+
+It's built with Rust, Vue and PostGIS, and the same Rust code that runs on the server also runs in the browser as WebAssembly. Android and iPhone apps are in testing. The code is private.
+
 ## 📷 [raspilapse](https://github.com/ekstremedia/raspilapse)
 
 My magnum opus. Raspilapse turns a Raspberry Pi and a camera module into a timelapse camera that runs around the clock, all year.
@@ -31,7 +39,6 @@ Short for Agent Plan and Execute. It helps AI coding agents like Claude Code and
 ## Sites I've built and run
 
 - 🌌 **[nesthus.no](https://nesthus.no)**: live cameras, weather, tides and northern lights, updated in real time
-- 🥾 **[TurLink](https://turlink.no)**: a hiking companion where you can open and fix GPX files right in your browser
 - 📰 **[Vestfold.info](https://vestfold.info)**: local news, jobs, events and weather for Vestfold
 
 The code for these is private, but I'm happy to show you around.
