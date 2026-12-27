@@ -14,7 +14,15 @@ A hiking map for Norway that runs in your browser. Find marked trails, record yo
 
 It also has a [GPX tool](https://turlink.no/gpx) that shows your track on a map and in 3D, fixes GPS errors and draws new routes. Files open on your own device and are only uploaded if you save them to your account.
 
-It's built with Rust, Vue and PostGIS, and the same Rust code that runs on the server also runs in the browser as WebAssembly. Android and iPhone apps are in testing. The code is private.
+It's built with Rust, Vue and PostGIS, and the same Rust code that runs on the server also runs in the browser as WebAssembly. Android and iPhone apps are in testing.
+
+The 3D maps come from **[kart3d](https://github.com/ekstremedia/kart3d)**, my open source toolkit built on MapLibre. It puts a route on real terrain with Norwegian maps, and flies a camera along it. It works on its own or as a Vue component, and it's [on npm](https://www.npmjs.com/package/kart3d).
+
+## 📰 [Vestfold.info](https://vestfold.info)
+
+Everything local in Vestfold, gathered in one place and updated all day. It sums up the day's news with links to the local papers, and lists job openings from NAV, concerts and shows, places to eat with opening hours, and the weather hour by hour.
+
+Pages you have open tell you when something new comes in. You can also install it as an app, and it works offline with the last content it fetched. It's built with Laravel, Nuxt and PostgreSQL, and comes in Bokmål, Nynorsk, English and Spanish.
 
 ## 📷 [raspilapse](https://github.com/ekstremedia/raspilapse)
 
@@ -36,12 +44,11 @@ It's written in Python, and it runs the cameras on my own website.
 
 Short for Agent Plan and Execute. It helps AI coding agents like Claude Code and Codex with bigger jobs: write a plan first, then let smaller agents carry it out, with an independent review. The plan is a plain Markdown file that keeps your place, so you can stop and pick up again later.
 
-## Sites I've built and run
+## 🌌 [nesthus.no](https://nesthus.no)
 
-- 🌌 **[nesthus.no](https://nesthus.no)**: live cameras, weather, tides and northern lights, updated in real time
-- 📰 **[Vestfold.info](https://vestfold.info)**: local news, jobs, events and weather for Vestfold
+My own website, with live cameras, weather, tides and northern lights, updated in real time.
 
-The code for these is private, but I'm happy to show you around.
+The code for TurLink, Vestfold.info and nesthus.no is private, but I'm happy to show you around.
 
 ## Say hello
 
