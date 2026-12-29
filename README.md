@@ -48,7 +48,7 @@ Short for Agent Plan and Execute. It helps AI coding agents like Claude Code and
 
 My own website, with live cameras, weather, tides and northern lights, updated in real time.
 
-The code for TurLink, Vestfold.info and nesthus.no is private, but I'm happy to show you around.
+I keep the code for Vestfold.info and nesthus.no private. I'm happy to show you around.
 
 ## Say hello
 
