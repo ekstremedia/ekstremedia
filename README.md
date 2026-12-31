@@ -8,13 +8,13 @@ I'm a software developer in Vestfold, Norway. I build websites, apps and tools t
 
 **I'm open to new projects and job opportunities.** [Send me an email](mailto:terje@nesthus.no), in Norwegian or English.
 
-## 🥾 [TurLink](https://turlink.no)
+## 🥾 [TurLink](https://github.com/ekstremedia/turlink)
 
-A hiking map for Norway that runs in your browser. Find marked trails, record your walk, and share it with friends, live or afterwards. Walks are private until you share them, and you don't need an account to get started.
+A hiking map for Norway that runs in your browser, at **[turlink.no](https://turlink.no)**. Find marked trails, record your walk, and share it with friends, live or afterwards. Walks are private until you share them, and you don't need an account to get started.
 
 It also has a [GPX tool](https://turlink.no/gpx) that shows your track on a map and in 3D, fixes GPS errors and draws new routes. Files open on your own device and are only uploaded if you save them to your account.
 
-It's built with Rust, Vue and PostGIS, and the same Rust code that runs on the server also runs in the browser as WebAssembly. Android and iPhone apps are in testing.
+It's built with Rust, Vue and PostGIS, and the same Rust code that runs on the server also runs in the browser as WebAssembly. The website and API are open source under the MIT licence, so you can read the code, run your own copy or contribute. Android and iPhone apps are in testing, and their code is private.
 
 The 3D maps come from **[kart3d](https://github.com/ekstremedia/kart3d)**, my open source toolkit built on MapLibre. It puts a route on real terrain with Norwegian maps, and flies a camera along it. It works on its own or as a Vue component, and it's [on npm](https://www.npmjs.com/package/kart3d).
 
